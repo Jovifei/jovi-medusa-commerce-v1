@@ -1,19 +1,47 @@
 {
   "schema_version": 1,
   "specification_date": "2026-09-05",
+  "revision": {
+    "date": "2026-12-09",
+    "task": "AUTOMATION-20261209-01",
+    "owner_decision": "Jovi item 109 event e1356 (2026-12-09): approved opening a branch + PR to bind this transport file to candidate C4-CAND-20261208-01; merge NOT approved",
+    "previous_target": "C3 synthetic delivery package (superseded; see superseded_c3_binding)"
+  },
   "transport_name": "MANUAL_SECURE_CLOUD_OR_DIRECT_LINK",
   "transport_type": "HUMAN_CONTROLLED_ONE_TO_ONE",
+  "candidate_binding": {
+    "candidate_id": "C4-CAND-20261208-01",
+    "source_revision": "25ef15386b21bcc53277c0d5af5973ad8ea272eb",
+    "audited_filename": "SYNTH-C4-CAND-20261208-01-MODBUS-RTU-0.2.0-dev.zip",
+    "freeze_record": "AUTOMATION-20261208-07 / C4-CANDIDATE-FREEZE-20261208-01.md",
+    "freeze_record_sha256": "8b4099597dc27c6191018d06050aaa2f8de610edbf8529b093267935cdccfc75",
+    "independent_review": "AUTOMATION-20261208-08 / REVIEW_PASS (package bytes only)",
+    "independent_review_report_sha256": "4a23f7018c0f06f94d3187a4f5743b6dcb530d6b37ee8bed7ec2168460c7753f",
+    "installer_sha256": "bc08cbdbbd8ddbeb52562b0cc834a0e919f91ef9f9b3785c3f697642f6a1cf1a",
+    "installer_size_bytes": 34563470,
+    "portable_zip_sha256": "7d1c1003aa888fea22b604bbccc376ed2c5e8fbf66d3a092001a6dbce554acca",
+    "portable_zip_size_bytes": 48289179,
+    "manifest_json_sha256": "c57a3d2ffb02b483ef59a8aae7743183e8d95a8e52f342f805daad6008421517",
+    "manifest_json_size_bytes": 911
+  },
   "canonical_customer_visible_filename": "JoviModbusDiagnosticToolkit-0.2.0-dev-Windows-x64.zip",
-  "immutable_underlying_package_sha256": "4bd5703ae80fcea9c1dcf7d5d1ea2a02fe282a5cf6ef3f04a2c9703db5188e59",
-  "package_size_bytes": 82853839,
-  "alias_mapping_rule": "JoviModbusDiagnosticToolkit-0.2.0-dev-Windows-x64.zip is byte-for-byte identical to SYNTH-C3-MODBUS-RTU-0.2.0-dev.zip",
+  "immutable_underlying_package_sha256": "b85ea5447d6ded708bcea1de90aa6d137a0f7b80e36136a0a789db0407b60c44",
+  "package_size_bytes": 82854060,
+  "alias_mapping_rule": "JoviModbusDiagnosticToolkit-0.2.0-dev-Windows-x64.zip is byte-for-byte identical to SYNTH-C4-CAND-20261208-01-MODBUS-RTU-0.2.0-dev.zip",
   "access_procedure": "1. Buyer pays on Xianyu; 2. Jovi verifies payment manually and creates sanitized pilot order entry; 3. Jovi generates temporary access link (e.g. Baidu Netdisk with extraction code or private direct HTTPS link); 4. Jovi pastes download link, extraction code, and SHA256 integrity hash into Xianyu private chat; 5. Jovi provides certutil verification one-liner for buyer.",
   "expiration_revocation_policy": "Download links are order-scoped or time-limited (default 7 days). Links can be revoked immediately if dispute arises.",
   "human_verification_steps": [
     "Recompute local delivery package SHA256 before uploading/sharing",
-    "Verify underlying hash matches 4bd5703ae80fcea9c1dcf7d5d1ea2a02fe282a5cf6ef3f04a2c9703db5188e59 exactly",
+    "Verify underlying hash matches b85ea5447d6ded708bcea1de90aa6d137a0f7b80e36136a0a789db0407b60c44 exactly",
     "Include PowerShell command in delivery message: certutil -hashfile <filename> SHA256"
   ],
   "automated_platform_send": false,
-  "verdict": "C4_MANUAL_DELIVERY_TRANSPORT_FROZEN"
+  "superseded_c3_binding": {
+    "note": "C3 originals are not available on any local disk or backup; equality is NOT claimed. The C3 binding was superseded by owner decisions e1274 (new candidate re-freeze) and e1356 (transport binding update).",
+    "c3_package_filename": "SYNTH-C3-MODBUS-RTU-0.2.0-dev.zip",
+    "c3_package_sha256": "4bd5703ae80fcea9c1dcf7d5d1ea2a02fe282a5cf6ef3f04a2c9703db5188e59",
+    "c3_package_size_bytes": 82853839
+  },
+  "verdict": "C4_MANUAL_DELIVERY_TRANSPORT_FROZEN",
+  "verdict_scope": "CANDIDATE_C4-CAND-20261208-01"
 }
